@@ -11,4 +11,7 @@ python -m pip install pytest
 python -m pytest -q
 ```
 
-See [tests/](tests/) for runnable synthetic examples and [AGENTS.md](AGENTS.md) for the agent start. No production integrations. MIT.
+See [tests/](tests/) for runnable synthetic examples and [AGENTS.md](AGENTS.md) for the agent start. No production integrations. [RSAL 1.0](LICENSE), source-available.
+
+## Licensing
+Up to two commercial human users are free; from the third a commercial license is required. AI agents do not count. Prior MIT grants remain valid. [Paid subscriptions](https://github.com/rrglab/rrglab/blob/main/COMMERCIAL-SUBSCRIPTION-POLICY.txt).
